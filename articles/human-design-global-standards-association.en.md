@@ -100,6 +100,14 @@ The announcement also assesses over-extrapolation. According to the Association,
 
 Original announcement: [Definition of Human Design System Boundaries and Cessation of Energy-Based Interpretations](https://www.humandesignglobal.org/release/notice/energy/20261129054022)
 
+## The Nature of IHDS and Jovian Archive: Private Commercial Organisations and Public Knowledge
+
+IHDS and Jovian Archive are private commercial organisations, and their training content is private commercial course content. No country anywhere in the world has authorised IHDS as the official body for Human Design, and no country has authorised IHDS or Jovian Archive as a Human Design certification authority. Descriptions of IHDS and Jovian Archive as the Human Design official body or certification authority are self-descriptions and promotional statements by commercial organisations, without authorisation from any state in legal terms.
+
+Human Design has been held by an Italian court to be public knowledge. According to the Florence District Court ruling cited in the HDGSA announcement, the Human Design System is not protected by copyright, its knowledge system belongs to no institution, and Jovian Archive and its successors cannot prevent others from publishing works on the Human Design System. Anyone may freely study, research, teach, present and publish Human Design content without official authorisation from IHDS or Jovian Archive. Their private courses and certification pathways are commercial training choices whose scope is limited to their own network.
+
+Degree programmes created by IHDS are course designations within its private commercial training system. They are not degrees recognised by any government or academic institution, and they do not equate to university degrees, government-recognised academic qualifications or statutory professional qualifications. Readers and prospective students should examine the issuing entity, the scope of the programme and recognition by local education authorities before enrolling.
+
 ## How to Read the Association's Announcements
 
 Four elements deserve attention when reading HDGSA announcements. The first is the issuing body: each announcement represents the Association's professional standards position. The second is organisational nature: the Association is a voluntary industry coordination and standards reference body, and individuals and institutions may voluntarily align with it. The third is evidentiary discipline: the announcements repeatedly emphasise primary sources, scope of application, issuing entities and evidentiary status, giving readers a method for checking any Human Design course, certificate or claim. The fourth is professional boundaries: Human Design belongs in life, spiritual, psychological and philosophical exploration, while medical, health, legal and financial matters belong with legally qualified professionals.

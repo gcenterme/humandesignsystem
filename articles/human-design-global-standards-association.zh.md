@@ -100,6 +100,14 @@ Human Design Global Standards Association，中文可譯為「人類圖全球標
 
 公告原文：[Definition of Human Design System Boundaries and Cessation of Energy-Based Interpretations](https://www.humandesignglobal.org/release/notice/energy/20261129054022)
 
+## IHDS 與 Jovian Archive 的性質：私人商業機構與公共知識
+
+IHDS 與 Jovian Archive 屬私人商業機構，培訓內容屬其私人商業課程內容。全球並無任何國家授權 IHDS 為 Human Design 官方機構，亦無任何國家授權 IHDS 或 Jovian Archive 成為 Human Design 認證權威。IHDS 與 Jovian Archive 自稱 Human Design 官方或認證權威，屬商業機構的自稱與推廣表述，法律地位上並未獲得任何國家授權。
+
+Human Design 已在意大利法庭判定為公共知識。按 HDGSA 公告引述的佛羅倫斯地方法院裁決，Human Design System 不受版權保護，其知識體系不屬於任何機構擁有，Jovian Archive 及其繼承者不能阻止他人出版有關 Human Design System 的著作。任何人均可自由學習、研究、教授、發表及出版有關 Human Design 的內容，無須取得 IHDS 或 Jovian Archive 的官方授權；其私人課程與證書路徑，屬商業培訓選擇，適用範圍限於其自身網絡。
+
+IHDS 自設的 degree 課程，屬其私人商業培訓體系內的課程稱謂，並非任何政府或學術機構認可的 degree，亦不等同大學學位、政府認可學歷或法定專業資格。讀者及 有意報讀的學生在報讀前，宜查閱發證實體、課程適用範圍及當地教育機關的認可狀況。
+
 ## 如何閱讀協會公告
 
 閱讀 HDGSA 公告，宜同時留意四個要素。第一是發布主體：公告由協會發布，內容代表協會的專業標準立場。第二是組織性質：協會屬自願業界協調及標準參考組織，個人與機構可自願依循。第三是證據要求：公告反覆強調一手來源、適用範圍、發證實體與證據狀態，讀者可按同一方法核對任何人類圖課程、證書與說法。第四是專業邊界：人類圖適合放在生命、靈性、心理與哲學探索範疇，醫療、健康、法律與財務事項宜由具法定資格的專業人士處理。
