@@ -124,10 +124,10 @@ Human Design Global Standards Association 的工作，集中於術語標準化�
 
 人類圖的價值，宜放在自我認識、制約覺察、關係理解與意識探索的層面衡量。公開標準、清楚邊界與誠實披露，有助從業者、教師、學生與公眾在共同語言之上討論人類圖，並把每一項說法放回其來源、範圍與證據狀態中理解。
 
-## 官方連結與相關資源
+## 相關連結與資源
 
 - Human Design Global Standards Association：[www.humandesignglobal.org](https://www.humandesignglobal.org)
 - 協會章程：[Bylaws & Professional Standards](https://www.humandesignglobal.org/)
-- 人類圖官方網站：[www.renleitu.asia](https://www.renleitu.asia)
+- 人類圖亞洲中文平台之一：[www.renleitu.asia](https://www.renleitu.asia)
 - 《人類圖分析師手冊》：[www.renleitu.org](https://www.renleitu.org)
 - Human Design Upperclass

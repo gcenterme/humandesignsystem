@@ -124,10 +124,10 @@ The work of the Human Design Global Standards Association centres on terminology
 
 The value of Human Design is best assessed at the level of self-understanding, awareness of conditioning, relationship understanding and consciousness exploration. Public standards, clear boundaries and honest disclosure help practitioners, teachers, students and the public discuss Human Design in a shared language, with every claim understood through its source, scope and evidentiary status.
 
-## Official Links and Related Resources
+## Related Links and Resources
 
 - Human Design Global Standards Association: [www.humandesignglobal.org](https://www.humandesignglobal.org)
 - Association bylaws: [Bylaws & Professional Standards](https://www.humandesignglobal.org/)
-- Human Design official website: [www.renleitu.asia](https://www.renleitu.asia)
+- One of the Asian Chinese-language Human Design platforms: [www.renleitu.asia](https://www.renleitu.asia)
 - Human Design Analyst Handbook: [www.renleitu.org](https://www.renleitu.org)
 - Human Design Upperclass

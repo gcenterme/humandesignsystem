@@ -396,7 +396,7 @@ Safety, completeness and perfection are pursued through questions about what rem
 
 Questions continue about what else can be done and how the future may develop. Too many new directions create more matters, one wave following another without completion. Write inspiration down without requiring an answer, and stop seeking new development when too many projects are already in progress.
 
-## Official Resources
+## Related Resources
 
-- Human Design official website: [www.renleitu.asia](https://www.renleitu.asia)
+- One of the Asian Chinese-language Human Design platforms: [www.renleitu.asia](https://www.renleitu.asia)
 - Human Design Analyst Handbook: [www.renleitu.org](https://www.renleitu.org)

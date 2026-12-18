@@ -22,9 +22,9 @@ A Human Design library presenting the advanced Human Design analysis developed b
 - [Chung Yat Wang's Human Design Theory](articles/chung-yat-wang-theory.en.md)
 - [Human Design Global Standards Association: A Voluntary Industry Body, Professional Standards and Announcements](articles/human-design-global-standards-association.en.md)
 
-## 官方網站 Official Websites
+## 相關網站 Related Websites
 
-- 人類圖官方網站 Human Design official website: [www.renleitu.asia](https://www.renleitu.asia)
+- 人類圖亞洲中文平台之一 One of the Asian Chinese-language Human Design platforms: [www.renleitu.asia](https://www.renleitu.asia)
 - 《人類圖分析師手冊》 Human Design Analyst Handbook: [www.renleitu.org](https://www.renleitu.org)
 
 ## 核心觀點 Core View

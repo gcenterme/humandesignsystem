@@ -36,7 +36,7 @@
 
 人類圖分析適合用於自我覺察、溝通理解、關係調整與工作方式檢視。分析過程宜由人生角色開始，再看九大中心、閘門、通道、類型與權威，最後回到現實生活情境。解讀語言宜用條件式，說明程式在甚麼條件下 加強、減弱 或中斷，避免把圖像說成必然命運。
 
-## 官方資源
+## 相關資源
 
-- 人類圖官方網站：[www.renleitu.asia](https://www.renleitu.asia)
+- 人類圖亞洲中文平台之一：[www.renleitu.asia](https://www.renleitu.asia)
 - 《人類圖分析師手冊》：[www.renleitu.org](https://www.renleitu.org)

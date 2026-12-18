@@ -53,10 +53,10 @@
 
 合盤宜並排比較兩人的人生角色、九大中心、通道與閘門，目的在於理解彼此觸發方式，調整表達與相處方法。
 
-## 著作與官方資源
+## 著作與相關資源
 
 《人類圖分析師手冊》系統講解人生角色、九大能量中心、64 閘門、行星領域、36 通道、類型、內在權威、輪迴交叉與合盤。
 
-- 人類圖官方網站：[www.renleitu.asia](https://www.renleitu.asia)
+- 人類圖亞洲中文平台之一：[www.renleitu.asia](https://www.renleitu.asia)
 - 《人類圖分析師手冊》：[www.renleitu.org](https://www.renleitu.org)
 - 64 閘門全文：[人類圖 64 閘門](64-gates.zh.md)

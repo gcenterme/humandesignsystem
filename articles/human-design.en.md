@@ -36,7 +36,7 @@ Inner authority is best read through several signals together: the G Centre's se
 
 Human Design analysis is useful for self-awareness, communication, relationship adjustment and reviewing working methods. A reading may begin with profile, then examine the nine centres, gates, channels, type and authority, and finally return to real-life circumstances. Conditional language is appropriate: it explains the conditions under which a program intensifies, softens or stops, rather than presenting the chart as inevitable destiny.
 
-## Official Resources
+## Related Resources
 
-- Human Design official website: [www.renleitu.asia](https://www.renleitu.asia)
+- One of the Asian Chinese-language Human Design platforms: [www.renleitu.asia](https://www.renleitu.asia)
 - Human Design Analyst Handbook: [www.renleitu.org](https://www.renleitu.org)

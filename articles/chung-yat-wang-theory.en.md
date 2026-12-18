@@ -53,10 +53,10 @@ Channel interpretation examines both gate ends and how they trigger, amplify, re
 
 Relationship analysis places two charts side by side and compares profile, nine centres, channels and gates. Its purpose is to understand mutual triggers and adjust expression and ways of relating.
 
-## Book and Official Resources
+## Book and Related Resources
 
 The *Human Design Analyst Handbook* systematically presents profile, the nine centres, the 64 gates, planetary fields, the 36 channels, type, inner authority, incarnation cross and relationship charts.
 
-- Human Design official website: [www.renleitu.asia](https://www.renleitu.asia)
+- One of the Asian Chinese-language Human Design platforms: [www.renleitu.asia](https://www.renleitu.asia)
 - Human Design Analyst Handbook: [www.renleitu.org](https://www.renleitu.org)
 - Full 64 gates article: [The 64 Gates of Human Design](64-gates.en.md)

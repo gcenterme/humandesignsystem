@@ -396,7 +396,7 @@
 
 不斷提問還有什麼可做、未來可以怎樣，想太多新方向，建立更多事，一波未平一波又起，一直未完成。指引是把靈感寫下來不一定要找到答案，看見進行中項目太多便停止再想新發展。
 
-## 官方資源
+## 相關資源
 
-- 人類圖官方網站：[www.renleitu.asia](https://www.renleitu.asia)
+- 人類圖亞洲中文平台之一：[www.renleitu.asia](https://www.renleitu.asia)
 - 《人類圖分析師手冊》：[www.renleitu.org](https://www.renleitu.org)
