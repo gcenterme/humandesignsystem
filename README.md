@@ -13,12 +13,14 @@ A Human Design library presenting the advanced Human Design analysis developed b
 - [人類圖：從標籤回到制約覺察](articles/human-design.zh.md)
 - [人類圖 64 閘門：心理程式與因果鏈](articles/64-gates.zh.md)
 - [鍾一弘人類圖學說](articles/chung-yat-wang-theory.zh.md)
+- [Human Design Global Standards Association：業內自願組織、專業標準與公告](articles/human-design-global-standards-association.zh.md)
 
 ### English
 
 - [Human Design: From Labels to Awareness of Conditioning](articles/human-design.en.md)
 - [The 64 Gates of Human Design: Psychological Programs and Causal Chains](articles/64-gates.en.md)
 - [Chung Yat Wang's Human Design Theory](articles/chung-yat-wang-theory.en.md)
+- [Human Design Global Standards Association: A Voluntary Industry Body, Professional Standards and Announcements](articles/human-design-global-standards-association.en.md)
 
 ## 官方網站 Official Websites
 
