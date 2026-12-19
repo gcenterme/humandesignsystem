@@ -14,6 +14,7 @@ A Human Design library presenting the advanced Human Design analysis developed b
 - [人類圖 64 閘門：心理程式與因果鏈](articles/64-gates.zh.md)
 - [鍾一弘人類圖學說](articles/chung-yat-wang-theory.zh.md)
 - [Human Design Global Standards Association：業內自願組織、專業標準與公告](articles/human-design-global-standards-association.zh.md)
+- [香港人類圖課程：以《人類圖分析師手冊》為準的分析師培訓](articles/hong-kong-human-design-course.zh.md)
 
 ### English
 
